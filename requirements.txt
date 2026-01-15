@@ -1,0 +1,48 @@
+# Dental Crown Segmentation GUI
+# Application de segmentation automatique de couronnes dentaires
+#
+# Installation: pip install -r requirements.txt
+
+# ============================================
+# GUI - Interface graphique
+# ============================================
+PyQt5>=5.15.0
+
+# ============================================
+# 3D Processing - Traitement de maillages 3D
+# ============================================
+numpy>=1.21.0
+trimesh>=3.9.0
+# vtk>=9.0.0          # Optionnel: visualisation avancee
+# open3d>=0.15.0      # Optionnel: traitement point cloud
+
+# ============================================
+# Deep Learning - Modeles IA
+# ============================================
+torch>=1.10.0
+torchvision>=0.11.0
+# Pour GPU NVIDIA: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+
+# ============================================
+# Visualization - Visualisation 3D
+# ============================================
+vedo>=2022.0.0
+matplotlib>=3.5.0
+
+# ============================================
+# Utilities - Utilitaires
+# ============================================
+scipy>=1.7.0
+scikit-learn>=1.0.0
+tqdm>=4.62.0
+
+# ============================================
+# Model Downloads - Telechargement de modeles
+# ============================================
+huggingface_hub>=0.16.0  # Pour telecharger les modeles pre-entraines
+
+# ============================================
+# Optional: Training - Entrainement (optionnel)
+# ============================================
+# tensorboard>=2.10.0
+# wandb>=0.13.0
